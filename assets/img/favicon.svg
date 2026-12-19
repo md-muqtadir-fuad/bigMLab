@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="330" viewBox="0 0 330 330">
+  <title>bigMLab icon - for dark backgrounds</title>
+  <!-- Brand colours: navy #03173F, blue #0250DF -->
+  <rect id="background" width="330" height="330" rx="64" fill="#000000"/>
+  <g id="icon">
+    <path id="left-arm" fill="#FFFFFF" d="M20 107.37Q20 64.37 56.87 86.49L158.4 147.41L158.4 207.01L59.3 147.55L59.3 255.17L20 278.75Z"/>
+    <path id="right-arm" fill="#0250DF" d="M310.4 107.37Q310.4 64.37 273.53 86.49L172 147.41L172 207.01L271.1 147.55L271.1 255.17L310.4 278.75Z"/>
+    <path id="right-stem" fill="#FFFFFF" d="M271.1 169.39 L310.4 145.81 L310.4 278.75 L271.1 255.17Z"/>
+    <path id="left-block" fill="#0250DF" d="M74.4 178.45 L158.4 228.85 L158.4 289.65 L74.4 239.25Z"/>
+    <path id="right-block" fill="#FFFFFF" d="M256 178.45 L172 228.85 L172 289.65 L256 239.25Z"/>
+    <circle id="dot" fill="#0250DF" cx="165.2" cy="80.85" r="29.2"/>
+  </g>
+</svg>
