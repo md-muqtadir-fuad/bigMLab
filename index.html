@@ -4,40 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="bigMLab builds clean, fast websites and is developing machine-learning products for real-world deployment.">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#0a0a0b">
   <title>bigMLab | Websites today. AI products next.</title>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/Onest-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-wrap">
+    <div class="container header-row">
       <a href="index.html" class="brand">
         <img src="assets/img/logo.svg" alt="bigMLab home" width="129" height="28">
       </a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
-      <nav id="site-nav" class="site-nav" aria-label="Main">
+      <nav id="site-nav" class="pill-nav" aria-label="Main">
         <a href="#services">Services</a>
         <a href="#work">Work</a>
         <a href="about.html">About</a>
-        <a href="#contact" class="btn btn-primary btn-sm">Contact</a>
+        <a href="#contact">Contact</a>
       </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
 
   <main>
     <!-- Hero -->
-    <section id="home" class="hero">
-      <div class="container">
-        <p class="badge">Websites now &middot; AI products in development</p>
-        <h1>Websites today.<br><span class="accent nowrap">AI products</span> next.</h1>
-        <p class="lead">bigMLab is a startup that designs and builds clean, fast websites, and is developing machine-learning products built for real-world deployment.</p>
-        <div class="actions">
-          <a href="#contact" class="btn btn-primary">Start a project</a>
-          <a href="#work" class="btn btn-ghost">See our work</a>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="status"><span class="dot"></span><span><strong>Open</strong> for web projects</span><span class="sep status-extra"></span><span class="status-extra">AI products in development</span></p>
+          <h1>Websites today.<br><span class="dim">AI products next.</span></h1>
+          <p class="lead">bigMLab is a startup building clean, fast websites, and developing machine-learning products made for real-world deployment.</p>
+          <div class="actions">
+            <a href="#contact" class="btn btn-primary btn-lg">Start a project</a>
+            <a href="#work" class="link-arrow">See our work
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="orbit" aria-hidden="true">
+          <div class="orbit-sphere"></div>
+          <div class="orbit-ring r1"></div>
+          <div class="orbit-ring r2"></div>
+          <img class="orbit-logo" src="assets/img/icon.svg" alt="">
+          <span class="orbit-chip c1"><span class="dot"></span>Websites <small>now</small></span>
+          <span class="orbit-chip c2"><span class="dot dot-idle"></span>ML products <small>next</small></span>
+          <span class="orbit-chip c3"><span class="dot dot-idle"></span>Deployment <small>next</small></span>
         </div>
       </div>
     </section>
@@ -46,7 +60,7 @@
     <section id="services" class="section">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">What we do</p>
+          <p class="eyebrow"><span class="dot"></span>What we do</p>
           <h2>From first page to deployed model.</h2>
           <p>We start with the web and are growing into machine learning.</p>
         </div>
@@ -54,7 +68,7 @@
           <article class="card">
             <div class="card-top">
               <span class="card-num">01</span>
-              <span class="tag tag-live">Available now</span>
+              <span class="tag tag-live"><span class="dot"></span>Available now</span>
             </div>
             <h3>Web design &amp; development</h3>
             <p>Responsive, fast websites and web apps, designed and built end to end.</p>
@@ -83,7 +97,7 @@
     <section id="work" class="section">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Projects</p>
+          <p class="eyebrow"><span class="dot"></span>Projects</p>
           <h2>Selected work</h2>
           <p>A few things we have built.</p>
         </div>
@@ -118,14 +132,16 @@
 
     <!-- Contact -->
     <section id="contact" class="section">
-      <div class="container narrow contact">
-        <p class="eyebrow">Contact</p>
-        <h2>Have a project in mind?</h2>
-        <p>Tell us what you are building and we will get back to you.</p>
-        <!-- Replace with the real contact email (both the link and the text) -->
-        <a class="contact-email" href="mailto:hello@example.com">hello@example.com</a>
-        <div>
-          <a class="btn btn-primary" href="mailto:hello@example.com">Email us</a>
+      <div class="container">
+        <div class="contact-card">
+          <p class="eyebrow"><span class="dot"></span>Contact</p>
+          <h2>Have a project in mind?</h2>
+          <p>Tell us what you are building and we will get back to you.</p>
+          <!-- Replace with the real contact email (link and text, here and below) -->
+          <a class="contact-email" href="mailto:hello@example.com">hello@example.com</a>
+          <div>
+            <a class="btn btn-primary btn-lg" href="mailto:hello@example.com">Email us</a>
+          </div>
         </div>
       </div>
     </section>
@@ -133,20 +149,16 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-top">
+      <div class="footer-row">
         <div class="footer-brand">
-          <img src="assets/img/logo.svg" alt="bigMLab" width="110" height="24">
-          <p>Websites today. AI products next.</p>
+          <img src="assets/img/logo.svg" alt="bigMLab" width="101" height="22">
+          <p>&copy; <span data-year></span> bigMLab</p>
         </div>
         <nav class="footer-nav" aria-label="Footer">
-          <a href="#services">Services</a>
-          <a href="#work">Work</a>
           <a href="about.html">About us</a>
           <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="#contact">Contact</a>
         </nav>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span data-year></span> bigMLab. All rights reserved.</p>
       </div>
     </div>
   </footer>

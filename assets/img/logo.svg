@@ -5,10 +5,8 @@
   <g id="logo">
     <g id="icon">
       <path id="left-arm" fill="#FFFFFF" d="M6.3 61.82Q6.3 18.82 43.17 40.94L144.7 101.86L144.7 161.46L45.6 102L45.6 209.62L6.3 233.2Z"/>
-      <path id="right-arm" fill="#0250DF" d="M296.7 61.82Q296.7 18.82 259.83 40.94L158.3 101.86L158.3 161.46L257.4 102L257.4 209.62L296.7 233.2Z"/>
+      <path id="right-arm" fill="#0250DF" d="M296.7 61.82Q296.7 18.82 259.83 40.94L158.3 101.86L158.3 161.46L257.4 102L257.4 124.59L296.7 101.01Z"/>
       <path id="right-stem" fill="#FFFFFF" d="M257.4 123.84 L296.7 100.26 L296.7 233.2 L257.4 209.62Z"/>
-      <path id="left-block" fill="#0250DF" d="M60.7 132.9 L144.7 183.3 L144.7 244.1 L60.7 193.7Z"/>
-      <path id="right-block" fill="#FFFFFF" d="M242.3 132.9 L158.3 183.3 L158.3 244.1 L242.3 193.7Z"/>
       <circle id="dot" fill="#0250DF" cx="151.5" cy="35.3" r="29.2"/>
     </g>
     <g id="wordmark">

@@ -14,23 +14,26 @@ bigMLab/
     ├── css/style.css       # Shared styles
     ├── js/main.js          # Mobile menu, footer year
     ├── img/
-    │   ├── logo.svg        # Logo for dark backgrounds (white + blue)
+    │   ├── logo.svg        # Logo v2 for dark backgrounds (white + blue)
     │   ├── icon.svg        # Icon only, for dark backgrounds
-    │   └── favicon.svg     # Icon on a black rounded square
+    │   └── favicon.svg     # Icon on a dark rounded square
     └── fonts/
-        ├── Onest-Variable.ttf
-        └── OFL.txt         # Font license (keep it next to the font)
+        ├── onest-latin.woff2  # Onest variable font, Latin subset for the web
+        └── OFL.txt            # Font license (keep it next to the font)
 ```
 
 ## Design
 
-| Role       | Value                  |
-|------------|------------------------|
-| Background | `#000000`              |
-| Text       | `#FFFFFF`              |
-| Accent     | `#0250DF` (brand blue) |
-| Font       | Onest (SIL OFL)        |
+| Role       | Value                                   |
+|------------|-----------------------------------------|
+| Background | `#0A0A0B` (near-black)                  |
+| Surfaces   | `#121214`, `#19191C`, `#232327`         |
+| Text       | `#F2F2F3`, muted `#9B9BA1`              |
+| Accent     | `#0250DF` (brand blue), fills only      |
+| Font       | Onest (SIL OFL), from the logo kit      |
 
+Brand blue is used for buttons and dots, never as text on the dark
+background: saturated blue text on near-black looks blurry.
 All colors are CSS variables at the top of [assets/css/style.css](assets/css/style.css).
 
 ## Run locally

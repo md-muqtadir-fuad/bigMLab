@@ -4,34 +4,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Terms and Conditions for the bigMLab website.">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#0a0a0b">
   <title>Terms &amp; Conditions | bigMLab</title>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/Onest-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-wrap">
+    <div class="container header-row">
       <a href="index.html" class="brand">
         <img src="assets/img/logo.svg" alt="bigMLab home" width="129" height="28">
       </a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
-      <nav id="site-nav" class="site-nav" aria-label="Main">
+      <nav id="site-nav" class="pill-nav" aria-label="Main">
         <a href="index.html#services">Services</a>
         <a href="index.html#work">Work</a>
         <a href="about.html">About</a>
-        <a href="index.html#contact" class="btn btn-primary btn-sm">Contact</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
 
   <main>
     <section class="page-header">
-      <div class="container narrow">
-        <p class="eyebrow">Legal</p>
+      <div class="container">
+        <p class="eyebrow"><span class="dot"></span>Legal</p>
         <h1>Terms &amp; Conditions</h1>
         <!-- Set the date when the terms are final -->
         <p class="muted">Last updated: DD Month YYYY</p>
@@ -42,8 +42,8 @@
       Placeholder structure only. Replace each section with your actual terms
       and have them reviewed before publishing.
     -->
-    <section class="section">
-      <div class="container narrow prose">
+    <section class="section pt-0">
+      <div class="container prose">
         <h2>1. Acceptance of terms</h2>
         <p>By accessing or using this website, you agree to these Terms &amp; Conditions.</p>
 
@@ -76,20 +76,16 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-top">
+      <div class="footer-row">
         <div class="footer-brand">
-          <img src="assets/img/logo.svg" alt="bigMLab" width="110" height="24">
-          <p>Websites today. AI products next.</p>
+          <img src="assets/img/logo.svg" alt="bigMLab" width="101" height="22">
+          <p>&copy; <span data-year></span> bigMLab</p>
         </div>
         <nav class="footer-nav" aria-label="Footer">
-          <a href="index.html#services">Services</a>
-          <a href="index.html#work">Work</a>
           <a href="about.html">About us</a>
           <a href="terms.html" aria-current="page">Terms &amp; Conditions</a>
+          <a href="index.html#contact">Contact</a>
         </nav>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span data-year></span> bigMLab. All rights reserved.</p>
       </div>
     </div>
   </footer>
