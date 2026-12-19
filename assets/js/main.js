@@ -26,6 +26,14 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // Pause the hero animation while it is scrolled out of view
+  const orbit = document.querySelector(".orbit");
+  if (orbit && "IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => {
+      orbit.classList.toggle("is-paused", !entry.isIntersecting);
+    }).observe(orbit);
+  }
+
   // Current year in the footer
   document.querySelectorAll("[data-year]").forEach((el) => {
     el.textContent = new Date().getFullYear();

@@ -241,6 +241,7 @@ img, svg { display: block; max-width: 100%; }
 /* ---------- Hero ---------- */
 .hero {
   padding: clamp(1.5rem, 4vw, 3rem) 0 clamp(2rem, 5vw, 3rem);
+  overflow-x: clip;   /* orbiting chips never cause sideways scrolling */
 }
 
 .hero-grid {
@@ -334,9 +335,138 @@ img, svg { display: block; max-width: 100%; }
   color: var(--muted);
 }
 
-.orbit-chip.c1 { top: 11%; left: 52%; }
-.orbit-chip.c2 { top: 56%; left: -3%; }
-.orbit-chip.c3 { bottom: 9%; right: 3%; }
+/* ---------- Hero visual animation ----------
+   Calm, transform/opacity-only motion so it stays smooth:
+   - chips orbit on ring r1 (one turn per minute) and stay upright
+   - two small dots travel the outer ring and ring r2
+   - a ripple spreads from the icon; a soft glow breathes behind it
+   Each moving part takes its starting angle from --a. The resting
+   transforms below equal the animation's first frame, so with motion
+   turned off everything sits still in the same place. */
+
+.orbit {
+  --orbit-turn: 60s;
+  animation: orbit-in 1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+/* Arm = a box the size of ring r1, rotated to the chip's angle */
+.orbit-arm {
+  position: absolute;
+  inset: 15%;
+  transform: rotate(var(--a));
+  animation: orbit-spin var(--orbit-turn) linear infinite;
+  pointer-events: none;
+}
+
+/* The chip sits on top of the arm and counter-rotates to stay upright */
+.orbit-arm .orbit-chip {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(calc(-1 * var(--a)));
+  animation:
+    orbit-counter var(--orbit-turn) linear infinite,
+    orbit-fade 0.6s ease-out var(--d, 0s) both;
+}
+
+/* Small dots travelling along a ring */
+.orbit-sat {
+  position: absolute;
+  transform: rotate(var(--a));
+  animation: orbit-spin var(--t, 40s) linear infinite;
+}
+
+.orbit-sat.s1 { inset: 0; }
+.orbit-sat.s2 { inset: 29%; animation-direction: reverse; }
+
+.orbit-sat i {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 50%;
+  background: var(--accent-dot);
+  box-shadow: 0 0 12px 2px rgba(59, 123, 255, 0.55);
+}
+
+.orbit-sat.s2 i {
+  background: #d4d4d8;
+  box-shadow: 0 0 10px 1px rgba(255, 255, 255, 0.25);
+}
+
+/* Ripple from the centre */
+.orbit-pulse {
+  position: absolute;
+  inset: 29%;
+  border: 1px solid rgba(59, 123, 255, 0.55);
+  border-radius: 50%;
+  opacity: 0;
+  animation: orbit-pulse 5s cubic-bezier(0.25, 0.6, 0.3, 1) infinite 1s;
+}
+
+/* Soft blue glow behind the icon */
+.orbit-glow {
+  position: absolute;
+  inset: 27%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(2, 80, 223, 0.3) 0%, rgba(2, 80, 223, 0) 65%);
+  animation: orbit-breathe 6s ease-in-out infinite;
+}
+
+/* Live status dot: a soft ping */
+.dot-live { position: relative; }
+
+.dot-live::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--accent-dot);
+  animation: dot-ping 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* Pause everything while the visual is off-screen (set by main.js) */
+.orbit.is-paused,
+.orbit.is-paused *,
+.orbit.is-paused .dot-live::after {
+  animation-play-state: paused;
+}
+
+@keyframes orbit-in {
+  from { opacity: 0; transform: scale(0.96); }
+}
+
+@keyframes orbit-fade {
+  from { opacity: 0; }
+}
+
+@keyframes orbit-spin {
+  from { transform: rotate(var(--a)); }
+  to   { transform: rotate(calc(var(--a) + 360deg)); }
+}
+
+@keyframes orbit-counter {
+  from { transform: translate(-50%, -50%) rotate(calc(-1 * var(--a))); }
+  to   { transform: translate(-50%, -50%) rotate(calc(-1 * var(--a) - 360deg)); }
+}
+
+@keyframes orbit-pulse {
+  0%   { transform: scale(0.55); opacity: 0; }
+  12%  { opacity: 0.8; }
+  100% { transform: scale(2.35); opacity: 0; }
+}
+
+@keyframes orbit-breathe {
+  0%, 100% { opacity: 0.55; transform: scale(0.94); }
+  50%      { opacity: 1;    transform: scale(1.06); }
+}
+
+@keyframes dot-ping {
+  0%       { transform: scale(1);   opacity: 0.7; }
+  75%, 100% { transform: scale(2.6); opacity: 0; }
+}
 
 /* ---------- Sections ---------- */
 .section {
@@ -516,6 +646,15 @@ img, svg { display: block; max-width: 100%; }
 
 .prose a:hover { text-decoration-color: var(--text); }
 
+.prose ul {
+  margin: 0 0 1em;
+  padding-left: 1.25rem;
+}
+
+.prose li { margin-bottom: 0.4em; padding-left: 0.25rem; }
+.prose li::marker { color: var(--subtle); }
+.prose strong { font-weight: 600; color: var(--text); }
+
 /* Call-to-action band */
 .cta-band {
   display: flex;
@@ -585,8 +724,6 @@ img, svg { display: block; max-width: 100%; }
   }
 
   .orbit-logo { width: 24%; }
-  .orbit-chip.c2 { top: 65%; left: 0; }
-  .orbit-chip.c3 { bottom: 6%; right: 0; }
 }
 
 @media (max-width: 760px) {
@@ -624,4 +761,9 @@ img, svg { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
+
+  /* Hero visual stays still, in its resting layout */
+  .orbit,
+  .orbit *,
+  .dot-live::after { animation: none !important; }
 }

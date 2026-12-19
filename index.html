@@ -33,7 +33,7 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="status"><span class="dot"></span><span><strong>Open</strong> for web projects</span><span class="sep status-extra"></span><span class="status-extra">AI products in development</span></p>
+          <p class="status"><span class="dot dot-live"></span><span><strong>Open</strong> for web projects</span><span class="sep status-extra"></span><span class="status-extra">AI products in development</span></p>
           <h1>Websites today.<br><span class="dim">AI products next.</span></h1>
           <p class="lead">bigMLab is a startup building clean, fast websites, and developing machine-learning products made for real-world deployment.</p>
           <div class="actions">
@@ -44,14 +44,27 @@
           </div>
         </div>
 
+        <!-- Animated hero visual. --a = starting angle (0deg = top, clockwise),
+             --t = time for one turn, --d = fade-in delay. Styles: "Hero visual animation" in style.css -->
         <div class="orbit" aria-hidden="true">
           <div class="orbit-sphere"></div>
           <div class="orbit-ring r1"></div>
           <div class="orbit-ring r2"></div>
+          <div class="orbit-glow"></div>
+          <div class="orbit-pulse"></div>
+          <div class="orbit-sat s1" style="--a: 215deg; --t: 45s"><i></i></div>
+          <div class="orbit-sat s2" style="--a: 100deg; --t: 28s"><i></i></div>
           <img class="orbit-logo" src="assets/img/icon.svg" alt="">
-          <span class="orbit-chip c1"><span class="dot"></span>Websites <small>now</small></span>
-          <span class="orbit-chip c2"><span class="dot dot-idle"></span>ML products <small>next</small></span>
-          <span class="orbit-chip c3"><span class="dot dot-idle"></span>Deployment <small>next</small></span>
+
+          <div class="orbit-arm" style="--a: 40deg; --d: 0.3s">
+            <span class="orbit-chip"><span class="dot dot-live"></span>Websites <small>now</small></span>
+          </div>
+          <div class="orbit-arm" style="--a: 160deg; --d: 0.45s">
+            <span class="orbit-chip"><span class="dot dot-idle"></span>Deployment <small>next</small></span>
+          </div>
+          <div class="orbit-arm" style="--a: 280deg; --d: 0.6s">
+            <span class="orbit-chip"><span class="dot dot-idle"></span>ML products <small>next</small></span>
+          </div>
         </div>
       </div>
     </section>
