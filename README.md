@@ -14,7 +14,7 @@ bigMLab/
     ├── css/style.css       # Shared styles
     ├── js/main.js          # Mobile menu, footer year
     ├── img/
-    │   ├── logo.svg        # Logo v2 for dark backgrounds (white + blue)
+    │   ├── logo.svg        # Logo v3 for dark backgrounds (white + blue)
     │   ├── icon.svg        # Icon only, for dark backgrounds
     │   └── favicon.svg     # Icon on a dark rounded square
     └── fonts/

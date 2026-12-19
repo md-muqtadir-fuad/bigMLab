@@ -32,6 +32,7 @@
   --accent-dot: #3b7bff;    /* small status dots */
 
   --font: "Onest", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
   --radius: 20px;
   --radius-lg: 28px;
@@ -252,25 +253,70 @@ img, svg { display: block; max-width: 100%; }
   min-height: min(calc(100svh - 160px), 760px);
 }
 
-.status {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.7rem;
-  margin-bottom: 2rem;
-  padding: 0.5rem 1.1rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  font-size: 0.9rem;
-  color: var(--muted);
+/* ---------- Hero equation ----------
+   One typeset equation (MathML) with a caption. Four thin bars fill blue
+   one after another (--eq-slot each), looping. With motion off the bars
+   stay grey. */
+.eqs {
+  --eq-slot: 4.5s;
+  --eq-cycle: 18s;           /* 4 bars x slot */
+  margin: 0 0 2.25rem;
 }
 
-.status strong { font-weight: 600; color: var(--text); }
+.eqs math {
+  font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", math;
+  font-size: 1.5rem;
+  color: var(--subtle);      /* soft grey: present, but not competing with the headline */
+}
 
-.status .sep {
-  width: 1px;
-  height: 14px;
+.eqs-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: 0.6rem;
+}
+
+.eqs-caption {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--subtle);
+  white-space: nowrap;
+}
+
+.eqs-progress {
+  display: flex;
+  gap: 4px;
+  flex: none;
+}
+
+.eqs-progress i {
+  position: relative;
+  width: 16px;
+  height: 2px;
+  overflow: hidden;
+  border-radius: 2px;
   background: var(--border-strong);
+}
+
+.eqs-progress i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--accent-dot);
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: eq-progress var(--eq-cycle) linear infinite backwards;
+}
+
+.eqs-progress i:nth-child(2)::after { animation-delay: calc(var(--eq-slot) * 1); }
+.eqs-progress i:nth-child(3)::after { animation-delay: calc(var(--eq-slot) * 2); }
+.eqs-progress i:nth-child(4)::after { animation-delay: calc(var(--eq-slot) * 3); }
+
+/* One slot = 25% of the cycle */
+@keyframes eq-progress {
+  0%        { transform: scaleX(0); opacity: 1; }
+  25%       { transform: scaleX(1); opacity: 1; }
+  25.1%, 100% { transform: scaleX(1); opacity: 0; }
 }
 
 .actions {
@@ -749,7 +795,8 @@ img, svg { display: block; max-width: 100%; }
     font-size: 1.05rem;
   }
 
-  .status-extra { display: none; }
+  .eqs math { font-size: 1.3rem; }
+  .eqs-caption { font-size: 0.72rem; white-space: normal; }
 
   .btn-lg { padding: 1rem 1.7rem; }
 
@@ -765,5 +812,6 @@ img, svg { display: block; max-width: 100%; }
   /* Hero visual stays still, in its resting layout */
   .orbit,
   .orbit *,
+  .eqs-progress i::after,
   .dot-live::after { animation: none !important; }
 }
