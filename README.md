@@ -1,4 +1,4 @@
-# bigMLab
+# bigM Lab
 
 Website for bigM Lab, [bigmlab.com](https://bigmlab.com/): a one-page main site, plus **About us**, **Terms & Conditions**, **Privacy Policy** and **Legal Notice** pages.
 Plain HTML, CSS and JavaScript, with no build step.
@@ -12,12 +12,16 @@ bigMLab/
 ├── terms.html              # Terms & Conditions
 ├── privacy.html            # Privacy Policy (update it before adding analytics, forms or ads)
 ├── notice.html             # Legal Notice: owner, copyright, reporting copied content
+├── 404.html                # Page not found
 ├── sitemap.xml             # Page list for search engines (update when pages change)
 ├── robots.txt              # Lets search engines in and points to the sitemap
+├── wrangler.jsonc          # How Cloudflare publishes the site
+├── .assetsignore           # Files that are kept off the website
 └── assets/
     ├── css/style.css       # Shared styles
     ├── js/main.js          # Mobile menu, footer year
     ├── js/consent.js       # Cookie choice; loads Google Analytics only after Accept
+    ├── js/lost.js          # Particle number on the 404 page
     ├── js/hero.js          # Interactive particle hero: neuron blast, rocket flight, website maker
     ├── img/
     │   ├── logo.svg        # Logo v3 for dark backgrounds (white + blue)
@@ -56,4 +60,7 @@ Then visit http://localhost:8000.
 
 ## Deploy
 
-Pushing to `main` updates [bigmlab.com](https://bigmlab.com/). When you add a page, list it in `sitemap.xml`.
+Work happens on the `development` branch. Merging it into `main` updates [bigmlab.com](https://bigmlab.com/).
+
+- New page: add it to `sitemap.xml`.
+- New file that visitors should not see: add it to `.assetsignore`.

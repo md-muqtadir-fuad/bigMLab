@@ -1,4 +1,4 @@
-// bigMLab: shared script for all pages
+// bigM Lab: shared script for all pages
 
 document.addEventListener("DOMContentLoaded", () => {
   const toggle = document.querySelector(".nav-toggle");

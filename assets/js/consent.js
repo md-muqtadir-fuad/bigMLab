@@ -1,4 +1,4 @@
-// bigMLab: Google Analytics, only for visitors who accept it
+// bigM Lab: Google Analytics, only for visitors who accept it
 //
 // Nothing is requested from Google until someone clicks Accept. The answer is
 // remembered for a year, and "Cookie settings" in the footer changes it.
@@ -64,8 +64,8 @@
   const answer = read();
   if (answer === "yes") start();
   else if (!answer && !navigator.globalPrivacyControl) {          // a browser-wide "do not track me" counts as no
-    if (!document.querySelector(".hero")) ask();
-    else {                                                         // home page: let people see the hero first
+    if (!document.querySelector(".hero, .lost")) ask();
+    else {                                                         // home and 404 page: let people see the particles first
       const later = () => { clearTimeout(timer); removeEventListener("scroll", later); if (!read()) ask(); };
       const timer = setTimeout(later, 10000);
       addEventListener("scroll", later, { passive: true });

@@ -1,0 +1,6 @@
+# Files in this folder that are not part of the website
+.*
+*.md
+wrangler.jsonc
+node_modules
+assets/office_pad
