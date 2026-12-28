@@ -655,6 +655,15 @@ img, svg { display: block; max-width: 100%; }
 
 .contact-email:hover { border-color: var(--text); }
 
+.contact-card .contact-note {
+  margin: 1.75rem 0 0;
+  font-size: 0.875rem;
+  color: var(--subtle);
+}
+
+.contact-note a { text-decoration: underline; text-underline-offset: 3px; }
+.contact-note a:hover { color: var(--text); }
+
 /* ---------- About: label / text rows ---------- */
 .rows { border-top: 1px solid var(--border); }
 
@@ -708,6 +717,15 @@ img, svg { display: block; max-width: 100%; }
 .prose li { margin-bottom: 0.4em; padding-left: 0.25rem; }
 .prose li::marker { color: var(--subtle); }
 .prose strong { font-weight: 600; color: var(--text); }
+
+/* Short version at the top of the Privacy Policy */
+.summary {
+  margin-bottom: 2.75rem;
+  padding: 1.5rem 1.75rem 0.75rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
 
 /* Call-to-action band */
 .cta-band {

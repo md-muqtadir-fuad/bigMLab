@@ -7,14 +7,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bigmlab.com/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://bigmlab.com/about</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://bigmlab.com/about.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://bigmlab.com/terms</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
-    <loc>https://bigmlab.com/terms.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://bigmlab.com/privacy</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://bigmlab.com/notice</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>

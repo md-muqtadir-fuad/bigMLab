@@ -1,6 +1,6 @@
 # bigMLab
 
-Website for bigM Lab, [bigmlab.com](https://bigmlab.com/): a one-page main site, plus an **About us** page and a **Terms & Conditions** page.
+Website for bigM Lab, [bigmlab.com](https://bigmlab.com/): a one-page main site, plus **About us**, **Terms & Conditions**, **Privacy Policy** and **Legal Notice** pages.
 Plain HTML, CSS and JavaScript, with no build step.
 
 ## Structure
@@ -10,6 +10,8 @@ bigMLab/
 ├── index.html              # One-page site: Hero, What we do, Contact
 ├── about.html              # About us
 ├── terms.html              # Terms & Conditions
+├── privacy.html            # Privacy Policy (update it before adding analytics, forms or ads)
+├── notice.html             # Legal Notice: owner, copyright, reporting copied content
 ├── sitemap.xml             # Page list for search engines (update when pages change)
 ├── robots.txt              # Lets search engines in and points to the sitemap
 └── assets/
