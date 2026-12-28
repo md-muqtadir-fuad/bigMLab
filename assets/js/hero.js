@@ -1,4 +1,4 @@
-// bigMLab: interactive particle hero (home page only)
+// bigM Lab: interactive particle hero (home page only)
 //
 // The pyramid, website, rocket and neural network are all made of particles.
 //   Neural network - explodes; the shockwave shatters the pyramid and the debris

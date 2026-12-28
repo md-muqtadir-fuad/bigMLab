@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This page can appear at any address, so links and files are found from the top of the site -->
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found | bigM Lab</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0a0b">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/icon-512.png">
+  <link rel="preload" href="assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo.svg" alt="bigM Lab home" width="125" height="28">
+      </a>
+      <nav id="site-nav" class="pill-nav" aria-label="Main">
+        <a href="index.html#services">Services</a>
+        <a href="about.html">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- The number turns into particles in assets/js/lost.js -->
+    <section class="lost">
+      <div class="container">
+        <p class="lost-code" aria-hidden="true">404</p>
+        <h1>No feasible solution.</h1>
+        <p class="lead">This page does not exist. It may have moved, or the address may have a typo.</p>
+        <div class="actions">
+          <a href="index.html" class="btn btn-primary btn-lg">Back to home</a>
+          <a href="index.html#contact" class="btn btn-ghost btn-lg">Contact us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <div class="footer-brand">
+          <img src="assets/img/logo.svg" alt="bigM Lab" width="98" height="22">
+          <p>&copy; <span data-year></span> bigM Lab</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="about.html">About us</a>
+          <a href="index.html#contact">Contact</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="notice.html">Legal Notice</a>
+          <button type="button" class="cookie-settings" hidden>Cookie settings</button>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/consent.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/lost.js"></script>
+</body>
+</html>

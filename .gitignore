@@ -10,6 +10,7 @@ desktop.ini
 
 # Dependencies / build output (if tooling is added later)
 node_modules/
+.wrangler/
 dist/
 
 # Environment

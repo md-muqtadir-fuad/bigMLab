@@ -1,0 +1,10 @@
+{
+  // How Cloudflare publishes the site. Files that stay private are listed in .assetsignore
+  "name": "bigmlab",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": ".",
+    // Unknown addresses show 404.html and answer with status 404
+    "not_found_handling": "404-page"
+  }
+}
