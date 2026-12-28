@@ -17,6 +17,7 @@ bigMLab/
 └── assets/
     ├── css/style.css       # Shared styles
     ├── js/main.js          # Mobile menu, footer year
+    ├── js/consent.js       # Cookie choice; loads Google Analytics only after Accept
     ├── js/hero.js          # Interactive particle hero: neuron blast, rocket flight, website maker
     ├── img/
     │   ├── logo.svg        # Logo v3 for dark backgrounds (white + blue)
