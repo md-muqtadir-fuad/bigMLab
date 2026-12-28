@@ -14,3 +14,6 @@ dist/
 
 # Environment
 .env
+
+#private
+assets/office_pad/

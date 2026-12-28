@@ -1,22 +1,27 @@
 # bigMLab
 
-Website for bigMLab: a one-page main site, plus an **About us** page and a **Terms & Conditions** page.
+Website for bigM Lab, [bigmlab.com](https://bigmlab.com/): a one-page main site, plus an **About us** page and a **Terms & Conditions** page.
 Plain HTML, CSS and JavaScript, with no build step.
 
 ## Structure
 
 ```
 bigMLab/
-├── index.html              # One-page site: Hero, What we do, Projects, Contact
+├── index.html              # One-page site: Hero, What we do, Contact
 ├── about.html              # About us
 ├── terms.html              # Terms & Conditions
+├── sitemap.xml             # Page list for search engines (update when pages change)
+├── robots.txt              # Lets search engines in and points to the sitemap
 └── assets/
     ├── css/style.css       # Shared styles
     ├── js/main.js          # Mobile menu, footer year
+    ├── js/hero.js          # Interactive particle hero: neuron blast, rocket flight, website maker
     ├── img/
     │   ├── logo.svg        # Logo v3 for dark backgrounds (white + blue)
     │   ├── icon.svg        # Icon only, for dark backgrounds
-    │   └── favicon.svg     # Icon on a dark rounded square
+    │   ├── favicon.svg     # Icon on a dark rounded square
+    │   ├── icon-512.png    # Icon for phones and search results
+    │   └── og-image.png    # Preview picture when the site is shared
     └── fonts/
         ├── onest-latin.woff2  # Onest variable font, Latin subset for the web
         └── OFL.txt            # Font license (keep it next to the font)
@@ -48,4 +53,4 @@ Then visit http://localhost:8000.
 
 ## Deploy
 
-GitHub Pages: **Settings → Pages → Deploy from a branch → `main` / root**.
+Pushing to `main` updates [bigmlab.com](https://bigmlab.com/). When you add a page, list it in `sitemap.xml`.
