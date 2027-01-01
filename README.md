@@ -8,6 +8,8 @@ Plain HTML, CSS and JavaScript, with no build step.
 ```
 bigMLab/
 ├── index.html              # One-page site: Hero, What we do, Contact
+├── oda.html                # Product: Open Download Accelerator
+├── oda/                    # Its privacy policy and share picture (the program links here)
 ├── about.html              # About us
 ├── terms.html              # Terms & Conditions
 ├── privacy.html            # Privacy Policy (update it before adding analytics, forms or ads)
@@ -19,10 +21,13 @@ bigMLab/
 ├── .assetsignore           # Files that are kept off the website
 └── assets/
     ├── css/style.css       # Shared styles
+    ├── css/oda.css         # Styles for oda.html only
     ├── js/main.js          # Mobile menu, footer year
     ├── js/consent.js       # Cookie choice; loads Google Analytics only after Accept
+    ├── js/oda.js           # Download demo and dark/light picture on oda.html
     ├── js/lost.js          # Particle number on the 404 page
     ├── js/hero.js          # Interactive particle hero: neuron blast, rocket flight, website maker
+    ├── oda/                # Pictures of Open Download Accelerator (from its own repository, docs/)
     ├── img/
     │   ├── logo.svg        # Logo v3 for dark backgrounds (white + blue)
     │   ├── icon.svg        # Icon only, for dark backgrounds
@@ -63,4 +68,5 @@ Then visit http://localhost:8000.
 Work happens on the `development` branch. Merging it into `main` updates [bigmlab.com](https://bigmlab.com/).
 
 - New page: add it to `sitemap.xml`.
+- New release of Open Download Accelerator: change the version in `oda.html` (search for the old number).
 - New file that visitors should not see: add it to `.assetsignore`.

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Download Accelerator for Windows and Linux | bigM Lab</title>
+  <meta name="description" content="Download accelerator for Windows and Linux: up to 32 connections per file, resume, an extension for Edge and Chrome, video sites, FTP and torrents.">
+  <link rel="canonical" href="https://bigmlab.com/oda">
+  <meta name="theme-color" content="#0a0a0b">
+
+  <!-- Preview card when the page is shared (WhatsApp, Facebook, LinkedIn, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="bigM Lab">
+  <meta property="og:title" content="Open Download Accelerator for Windows and Linux">
+  <meta property="og:description" content="Download accelerator for Windows and Linux: up to 32 connections per file, resume, an extension for Edge and Chrome, video sites, FTP and torrents.">
+  <meta property="og:url" content="https://bigmlab.com/oda">
+  <meta property="og:image" content="https://bigmlab.com/oda/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Open Download Accelerator">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/icon-512.png">
+  <link rel="preload" href="assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/oda.css">
+
+  <!-- Tells search engines this is a program. New release: change the version here and in the links below -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Open Download Accelerator",
+    "alternateName": "ODA",
+    "url": "https://bigmlab.com/oda",
+    "description": "Download accelerator for Windows and Linux: up to 32 connections per file, resume, an extension for Edge and Chrome, video sites, FTP and torrents.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows 10, Windows 11, Linux",
+    "softwareVersion": "1.5.1",
+    "fileSize": "54MB",
+    "downloadUrl": "https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/Open-Download-Accelerator-Setup-1.5.1.exe",
+    "image": "https://bigmlab.com/oda/og-image.png",
+    "screenshot": "https://bigmlab.com/assets/oda/look-dark.png",
+    "license": "https://polyformproject.org/licenses/noncommercial/1.0.0",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "Md. Muqtadir Fuad", "url": "https://md-muqtadir-fuad.github.io/" },
+    "publisher": { "@id": "https://bigmlab.com/#organization" }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo.svg" alt="bigM Lab home" width="125" height="28">
+      </a>
+      <nav id="site-nav" class="pill-nav" aria-label="Main">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#products" aria-current="page">Products</a>
+        <a href="about.html">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero oda-hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="oda-name"><img src="assets/oda/icon.svg" alt="" width="52" height="52">For Windows and Linux</p>
+          <h1>Open Download Accelerator</h1>
+          <p class="lead">One file, up to 32 connections. It catches downloads from your browser, saves videos, and picks up where it stopped.</p>
+          <div class="actions">
+            <a href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/Open-Download-Accelerator-Setup-1.5.1.exe" class="btn btn-primary btn-lg">Download for Windows</a>
+            <a href="#linux" class="link-arrow">Get it for Linux
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
+            </a>
+          </div>
+          <p class="oda-facts">Version 1.5.1 for Windows 10 and 11, 54 MB, free for non-commercial use.<br>
+            Short on space? Take the <a href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/Open-Download-Accelerator-Tiny-1.5.1.zip">tiny edition</a>: under 0.5 MB, no setup.</p>
+        </div>
+
+        <!-- Interactive demo, drawn by assets/js/oda.js -->
+        <div class="pipe">
+          <button type="button" class="pipe-stage" aria-label="Pause or resume the demo"><canvas aria-hidden="true"></canvas></button>
+          <p class="pipe-status"></p>
+          <div class="pipe-control">
+            <label for="connections">Connections <output id="connections-count" for="connections">8 connections</output></label>
+            <input type="range" id="connections" min="1" max="32" value="8">
+            <small>An illustration. Real speed depends on the server and your internet line.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="dot"></span>The program</p>
+          <h2>Dark, light, or like your Windows.</h2>
+          <p>Drag the line to compare.</p>
+        </div>
+        <div class="compare">
+          <img src="assets/oda/look-dark.png" width="1044" height="647" alt="The window in the dark theme, with downloads running">
+          <img src="assets/oda/look-light.png" width="1044" height="647" alt="The same window in the light theme">
+          <input type="range" min="0" max="100" value="50" aria-label="Compare the dark and the light theme">
+          <span class="compare-grip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span>
+        </div>
+        <div class="traits">
+          <div><h3>Keeps folders clean</h3><p>Only finished files show up. <em>Clean up</em> removes what abandoned downloads left behind.</p></div>
+          <div><h3>Catches browser downloads</h3><p>From Edge, Chrome and Brave. Hold Alt while clicking to keep one in the browser.</p></div>
+          <div><h3>A button on every video</h3><p>Pick the quality, or only the sound. YouTube and 1800+ other sites work through yt-dlp.</p></div>
+          <div><h3>More than web links</h3><p>HLS streams (.m3u8), FTP, magnet links and .torrent files.</p></div>
+          <div><h3>Tidy folders</h3><p>Files are sorted by type: video, music, documents, programs and more.</p></div>
+          <div><h3>One speed limit</h3><p>For all downloads together, switched on and off from the toolbar.</p></div>
+          <div><h3>Checked when finished</h3><p>On Windows, your antivirus scans every file before you open it.</p></div>
+          <div><h3>Small on its own</h3><p>The program is about 500 KB and needs nothing else installed.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section pt-0">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="dot"></span>Install</p>
+          <h2>Windows, in three steps.</h2>
+        </div>
+        <ol class="steps">
+          <li>Click <a href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/Open-Download-Accelerator-Setup-1.5.1.exe"><strong>Download for Windows</strong></a>. If your browser says the file is not commonly downloaded, choose <strong>Keep</strong>.</li>
+          <li>Open the file and click <strong>I agree</strong>, <strong>Next</strong>, <strong>Install</strong>. It installs for your Windows account only, and brings yt-dlp, FFmpeg and Deno along for video sites.</li>
+          <li>If Windows says it protected your PC, click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+        </ol>
+        <p class="oda-note"><strong>Used U-loader or Open Download Manager before?</strong> This is the same program under a new name. Close the old one and run this setup once. Your settings, list and unfinished downloads move over.</p>
+      </div>
+    </section>
+
+    <section id="linux" class="section pt-0">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="dot"></span>New in 1.5</p>
+          <h2>Linux, Raspberry Pi and NAS.</h2>
+          <p>On Linux it is a command line program: one file of about 0.5 MB that needs nothing else. There is no window yet.</p>
+        </div>
+        <div class="oda-get">
+          <a class="btn btn-ghost" href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/oda-1.5.1-linux-x86_64.tar.gz">PC (x86_64)</a>
+          <a class="btn btn-ghost" href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/oda-1.5.1-linux-arm64.tar.gz">64-bit ARM (Raspberry Pi, NAS)</a>
+        </div>
+<pre class="cli" tabindex="0" aria-label="Install on Linux"><span># unpack, install, download</span>
+tar xzf oda-*-linux-*.tar.gz
+sudo install -m 755 oda-*/oda /usr/local/bin/oda
+oda https://example.com/file.iso</pre>
+        <p class="oda-note">Not sure which one you need? Run <span class="addr">uname -m</span> and take ARM if it says <strong>aarch64</strong>. For video sites, also run <span class="addr">oda --get-ytdlp</span> and install <strong>ffmpeg</strong> from your distribution.</p>
+      </div>
+    </section>
+
+    <section id="browser" class="section pt-0">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="dot"></span>Browser extension</p>
+          <h2>Add it to your browser.</h2>
+          <p>Browsers want extensions from outside their store to be added by hand. You do this once, and the program shows the same steps when it first starts.</p>
+        </div>
+        <ol class="steps">
+          <li>In the program's window, click <strong>Edge</strong> or <strong>Chrome</strong>. Your browser opens, and the address you need is copied.
+            <img src="assets/oda/oda-guide.png" width="531" height="370" alt="The program's window with the buttons Edge and Chrome" loading="lazy">
+          </li>
+          <li>Paste the address into the address bar and press <strong>Enter</strong>. Or type it:<br><span class="addr">edge://extensions</span><span class="addr">chrome://extensions</span></li>
+        </ol>
+        <div class="browsers">
+          <input type="radio" name="browser" id="b-edge" checked><label for="b-edge">Microsoft Edge</label>
+          <input type="radio" name="browser" id="b-chrome"><label for="b-chrome">Google Chrome</label>
+          <ol class="steps for-edge">
+            <li>Turn on <strong>Developer mode</strong>, at the bottom left.
+              <img style="max-width: min(100%, 420px)" src="assets/oda/edge-1-devmode.png" width="760" height="760" alt="Edge: the Developer mode switch at the bottom left" loading="lazy">
+            </li>
+            <li>Click <strong>Load unpacked</strong>.
+              <img src="assets/oda/edge-2-load.png" width="860" height="300" alt="Edge: the Load unpacked button" loading="lazy">
+            </li>
+            <li>In the window of Open Download Accelerator click <strong>Copy</strong>. Paste the folder into the <strong>Folder</strong> box and click <strong>Select Folder</strong>.<br><span class="addr">C:\Users\you\AppData\Local\Programs\Open Download Accelerator\extension</span></li>
+            <li>Open Download Accelerator is now in the list.
+              <img src="assets/oda/edge-3-added.png" width="860" height="336" alt="Edge: Open Download Accelerator in the list of extensions" loading="lazy">
+            </li>
+          </ol>
+          <ol class="steps for-chrome">
+            <li>Turn on <strong>Developer mode</strong>, at the top right.
+              <img src="assets/oda/chrome-1-devmode.png" width="760" height="64" alt="Chrome: the Developer mode switch at the top right" loading="lazy">
+            </li>
+            <li>Click <strong>Load unpacked</strong>.
+              <img src="assets/oda/chrome-2-load.png" width="760" height="300" alt="Chrome: the Load unpacked button" loading="lazy">
+            </li>
+            <li>In the window of Open Download Accelerator click <strong>Copy</strong>. Paste the folder into the <strong>Folder</strong> box and click <strong>Select Folder</strong>.<br><span class="addr">C:\Users\you\AppData\Local\Programs\Open Download Accelerator\extension</span></li>
+            <li>Open Download Accelerator is now in the list.
+              <img src="assets/oda/chrome-3-added.png" width="520" height="388" alt="Chrome: Open Download Accelerator in the list of extensions" loading="lazy">
+            </li>
+          </ol>
+        </div>
+        <div class="oda-text">
+          <p>When the program's window says <strong>Connected</strong>, you are done. Download a file as usual, or point at a video and click the <strong>ODA</strong> button.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pt-0">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="dot"></span>Command line</p>
+          <h2>Made for scripts, too.</h2>
+          <p>The same engine runs in a terminal on Windows and Linux. Press Ctrl+C to pause, and run the same command again to go on.</p>
+        </div>
+<pre class="cli" tabindex="0" aria-label="Examples"><span># 16 connections, saved to a folder</span>
+oda -c 16 -d D:\Downloads https://example.com/file.iso
+
+<span># a video in 720p</span>
+oda -q 720 https://example.com/video
+
+<span># every link in a text file, sorted into folders</span>
+oda -i links.txt --categories</pre>
+      </div>
+    </section>
+
+    <section class="section pt-0">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="dot"></span>Questions</p>
+          <h2>If something is in the way.</h2>
+        </div>
+        <div class="ask">
+          <details><summary>Why are downloads faster with it?</summary><p>Many servers limit the speed of each connection. The program loads several parts of a file at the same time and puts them together. It cannot be faster than your internet line.</p></details>
+          <details><summary>Windows says it protected my PC. What now?</summary><p>Windows shows this for programs it has not seen often. Click <em>More info</em>, then <em>Run anyway</em>.</p></details>
+          <details><summary>Video sites fail or only offer low quality</summary><p>The helper yt-dlp updates itself every day. To do it now, open <em>Settings</em> and click <em>Install / update yt-dlp</em>.</p></details>
+          <details><summary>Picture and sound are saved as two files</summary><p>FFmpeg is missing. It comes with the setup. With the tiny edition, install it with <span class="addr">winget install Gyan.FFmpeg</span></p></details>
+          <details><summary>My browser still downloads the files itself</summary><p>The extension's popup must say <em>connected</em>. Also turn off the browser integration of other download managers.</p></details>
+          <details><summary>How do I save an .m3u8 stream as MP4?</summary><p>Add the link of the .m3u8 file like any other link. With FFmpeg, which comes with the Windows setup, you get one MP4 file.</p></details>
+          <details><summary>What does it not do?</summary><p>FTPS, copy-protected video such as Netflix or Spotify, and sharing (seeding) torrents.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="data" class="section pt-0">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="dot"></span>Your data and the license</p>
+          <h2>It collects nothing about you.</h2>
+        </div>
+        <div class="oda-text">
+          <p>The program has no accounts, no analytics and no tracking. Your downloads, settings and history stay on your computer.</p>
+          <ul>
+            <li>The extension passes links only to the program on your own computer. It also passes that site's cookies, so downloads that need you to be signed in work.</li>
+            <li>The program connects to the sites you download from, and once a day to GitHub to look for a new version. You can turn that off.</li>
+            <li>Please download only what you have the right to save.</li>
+          </ul>
+          <p>Read the <a href="oda/privacy.html">privacy policy of the program</a>.</p>
+          <p>You may use, study and change Open Download Accelerator for non-commercial purposes, under the <a href="https://github.com/md-muqtadir-fuad/oda/blob/main/LICENSE" rel="noopener">PolyForm Noncommercial License 1.0.0</a>. Commercial use is not allowed. The tools that come with the setup keep <a href="https://github.com/md-muqtadir-fuad/oda/blob/main/THIRD_PARTY_NOTICES.md" rel="noopener">their own licenses</a>.</p>
+          <p>Made by <a href="https://md-muqtadir-fuad.github.io/" rel="noopener">Md. Muqtadir Fuad</a>. See the <a href="https://github.com/md-muqtadir-fuad/oda" rel="noopener">source code</a>, <a href="https://github.com/md-muqtadir-fuad/oda/releases" rel="noopener">what is new and older versions</a>, or <a href="https://github.com/md-muqtadir-fuad/oda/issues" rel="noopener">report a problem</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <div class="footer-brand">
+          <img src="assets/img/logo.svg" alt="bigM Lab" width="98" height="22">
+          <p>&copy; <span data-year></span> bigM Lab</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="about.html">About us</a>
+          <a href="index.html#contact">Contact</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="notice.html">Legal Notice</a>
+          <button type="button" class="cookie-settings" hidden>Cookie settings</button>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/consent.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/oda.js"></script>
+</body>
+</html>

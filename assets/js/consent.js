@@ -7,6 +7,7 @@
 (() => {
   const TAG_ID = "GTM-KXRDNBP9";                    // Google tag; contains Analytics property G-BX08MGZE4R
   const KEY = "bigmlab-analytics";
+  const POLICY = new URL("../../privacy.html", document.currentScript.src).href;   // also right for pages in folders
   const YEAR = 365 * 24 * 60 * 60 * 1000;
   const isLive = /(^|\.)bigmlab\.com$/.test(location.hostname);   // visits to local copies are not counted
   let running = false;
@@ -47,7 +48,7 @@
       box = document.createElement("section");
       box.className = "consent";
       box.setAttribute("aria-label", "Cookie choice");
-      box.innerHTML = `<p>May we use Google Analytics to see how people use this website? It sets cookies. <a href="privacy.html">Privacy Policy</a></p>
+      box.innerHTML = `<p>May we use Google Analytics to see how people use this website? It sets cookies. <a href="${POLICY}">Privacy Policy</a></p>
         <div><button type="button" class="btn btn-ghost" data-answer="no">Decline</button><button type="button" class="btn btn-ghost" data-answer="yes">Accept</button></div>`;
       box.addEventListener("click", (e) => {
         const answer = e.target.dataset.answer;
