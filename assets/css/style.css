@@ -657,10 +657,10 @@ img, svg { display: block; max-width: 100%; }
 .product-text > p:not(.eyebrow) { margin-bottom: 1.75rem; color: var(--muted); }
 .product:hover .btn-ghost { border-color: var(--subtle); }
 
-/* The window runs off the right edge and slides in a little on hover */
-.product-shot { align-self: end; padding-top: clamp(1.75rem, 4vw, 3.25rem); }
-.product-shot img { display: block; width: 118%; height: auto; max-width: none; border: 1px solid var(--border-strong); border-width: 1px 0 0 1px; border-top-left-radius: 12px; transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
-.product:hover .product-shot img { transform: translate(-14px, -8px); }
+/* The whole window, which rises a little on hover */
+.product-shot { padding: clamp(1.75rem, 4vw, 3.25rem); padding-left: 0; }
+.product-shot img { display: block; width: 100%; height: auto; max-width: 540px; margin: 0 auto; border: 1px solid var(--border-strong); border-radius: 12px; transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.product:hover .product-shot img { transform: translateY(-6px); }
 
 /* ---------- Contact ---------- */
 .contact-card {
@@ -879,7 +879,7 @@ img, svg { display: block; max-width: 100%; }
 /* ---------- Tablet & mobile ---------- */
 @media (max-width: 900px) {
   .product { grid-template-columns: 1fr; }
-  .product-shot { padding: 0 0 0 clamp(1.75rem, 4vw, 3.25rem); }
+  .product-shot { padding: 0 clamp(1.75rem, 4vw, 3.25rem) clamp(1.75rem, 4vw, 3.25rem); }
 
   .hero-grid {
     grid-template-columns: 1fr;

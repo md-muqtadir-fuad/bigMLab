@@ -38,12 +38,13 @@
     "applicationCategory": "UtilitiesApplication",
     "applicationSubCategory": "Download manager",
     "operatingSystem": "Windows 10, Windows 11, Linux",
-    "softwareVersion": "1.5.1",
+    "softwareVersion": "1.5.2",
     "fileSize": "54MB",
-    "downloadUrl": "https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/Open-Download-Accelerator-Setup-1.5.1.exe",
+    "downloadUrl": "https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.2/Open-Download-Accelerator-Setup-1.5.2.exe",
     "image": "https://bigmlab.com/oda/og-image.png",
     "screenshot": "https://bigmlab.com/assets/oda/look-dark.png",
-    "license": "https://polyformproject.org/licenses/noncommercial/1.0.0",
+    "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+    "sameAs": ["https://github.com/md-muqtadir-fuad/oda", "https://sourceforge.net/projects/oda-video-downloader/"],
     "isAccessibleForFree": true,
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "author": { "@type": "Person", "name": "Md. Muqtadir Fuad", "url": "https://md-muqtadir-fuad.github.io/" },
@@ -77,13 +78,14 @@
           <h1>Open Download Accelerator</h1>
           <p class="lead">One file, up to 32 connections. It catches downloads from your browser, saves videos, and picks up where it stopped.</p>
           <div class="actions">
-            <a href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/Open-Download-Accelerator-Setup-1.5.1.exe" class="btn btn-primary btn-lg">Download for Windows</a>
+            <a href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.2/Open-Download-Accelerator-Setup-1.5.2.exe" class="btn btn-primary btn-lg">Download for Windows</a>
             <a href="#linux" class="link-arrow">Get it for Linux
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
             </a>
           </div>
-          <p class="oda-facts">Version 1.5.1 for Windows 10 and 11, 54 MB, free for non-commercial use.<br>
-            Short on space? Take the <a href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/Open-Download-Accelerator-Tiny-1.5.1.zip">tiny edition</a>: under 0.5 MB, no setup.</p>
+          <p class="oda-facts">Version 1.5.2 for Windows 10 and 11, 54 MB, free and open source.<br>
+            Short on space? Take the <a href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.2/Open-Download-Accelerator-Tiny-1.5.2.zip">tiny edition</a>: under 0.5 MB, no setup.<br>
+            Also on <a href="https://sourceforge.net/projects/oda-video-downloader/" rel="noopener">SourceForge</a>.</p>
         </div>
 
         <!-- Interactive demo, drawn by assets/js/oda.js -->
@@ -132,7 +134,7 @@
           <h2>Windows, in three steps.</h2>
         </div>
         <ol class="steps">
-          <li>Click <a href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/Open-Download-Accelerator-Setup-1.5.1.exe"><strong>Download for Windows</strong></a>. If your browser says the file is not commonly downloaded, choose <strong>Keep</strong>.</li>
+          <li>Click <a href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.2/Open-Download-Accelerator-Setup-1.5.2.exe"><strong>Download for Windows</strong></a>. If your browser says the file is not commonly downloaded, choose <strong>Keep</strong>.</li>
           <li>Open the file and click <strong>I agree</strong>, <strong>Next</strong>, <strong>Install</strong>. It installs for your Windows account only, and brings yt-dlp, FFmpeg and Deno along for video sites.</li>
           <li>If Windows says it protected your PC, click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
         </ol>
@@ -148,8 +150,8 @@
           <p>On Linux it is a command line program: one file of about 0.5 MB that needs nothing else. There is no window yet.</p>
         </div>
         <div class="oda-get">
-          <a class="btn btn-ghost" href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/oda-1.5.1-linux-x86_64.tar.gz">PC (x86_64)</a>
-          <a class="btn btn-ghost" href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.1/oda-1.5.1-linux-arm64.tar.gz">64-bit ARM (Raspberry Pi, NAS)</a>
+          <a class="btn btn-ghost" href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.2/oda-1.5.2-linux-x86_64.tar.gz">PC (x86_64)</a>
+          <a class="btn btn-ghost" href="https://github.com/md-muqtadir-fuad/oda/releases/download/v1.5.2/oda-1.5.2-linux-arm64.tar.gz">64-bit ARM (Raspberry Pi, NAS)</a>
         </div>
 <pre class="cli" tabindex="0" aria-label="Install on Linux"><span># unpack, install, download</span>
 tar xzf oda-*-linux-*.tar.gz
@@ -256,8 +258,8 @@ oda -i links.txt --categories</pre>
             <li>Please download only what you have the right to save.</li>
           </ul>
           <p>Read the <a href="oda/privacy.html">privacy policy of the program</a>.</p>
-          <p>You may use, study and change Open Download Accelerator for non-commercial purposes, under the <a href="https://github.com/md-muqtadir-fuad/oda/blob/main/LICENSE" rel="noopener">PolyForm Noncommercial License 1.0.0</a>. Commercial use is not allowed. The tools that come with the setup keep <a href="https://github.com/md-muqtadir-fuad/oda/blob/main/THIRD_PARTY_NOTICES.md" rel="noopener">their own licenses</a>.</p>
-          <p>Made by <a href="https://md-muqtadir-fuad.github.io/" rel="noopener">Md. Muqtadir Fuad</a>. See the <a href="https://github.com/md-muqtadir-fuad/oda" rel="noopener">source code</a>, <a href="https://github.com/md-muqtadir-fuad/oda/releases" rel="noopener">what is new and older versions</a>, or <a href="https://github.com/md-muqtadir-fuad/oda/issues" rel="noopener">report a problem</a>.</p>
+          <p>Open Download Accelerator is open source, under the <a href="https://github.com/md-muqtadir-fuad/oda/blob/main/LICENSE" rel="noopener">GNU General Public License, version 3</a>. You may use, study, share and change it, at home and at work. If you share it, pass on the <a href="https://github.com/md-muqtadir-fuad/oda" rel="noopener">source code</a> under the same license. The tools that come with the setup keep <a href="https://github.com/md-muqtadir-fuad/oda/blob/main/THIRD_PARTY_NOTICES.md" rel="noopener">their own licenses</a>.</p>
+          <p>For issues, mail to <a href="mailto:info@bigmlab.com">info@bigmlab.com</a> or open an <a href="https://github.com/md-muqtadir-fuad/oda/issues" rel="noopener">issue on GitHub</a>.</p>
         </div>
       </div>
     </section>
