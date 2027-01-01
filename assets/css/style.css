@@ -639,6 +639,29 @@ img, svg { display: block; max-width: 100%; }
 
 .card h3 a:hover { text-decoration-color: var(--text); }
 
+/* ---------- Product on the home page ---------- */
+.product {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  align-items: center;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: border-color 0.2s;
+}
+
+.product:hover { border-color: var(--border-strong); }
+.product-text { padding: clamp(1.75rem, 4vw, 3.25rem); }
+.product-text h2 { font-size: clamp(1.8rem, 3.2vw, 2.6rem); }
+.product-text > p:not(.eyebrow) { margin-bottom: 1.75rem; color: var(--muted); }
+.product:hover .btn-ghost { border-color: var(--subtle); }
+
+/* The window runs off the right edge and slides in a little on hover */
+.product-shot { align-self: end; padding-top: clamp(1.75rem, 4vw, 3.25rem); }
+.product-shot img { display: block; width: 118%; height: auto; max-width: none; border: 1px solid var(--border-strong); border-width: 1px 0 0 1px; border-top-left-radius: 12px; transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.product:hover .product-shot img { transform: translate(-14px, -8px); }
+
 /* ---------- Contact ---------- */
 .contact-card {
   padding: clamp(2.5rem, 7vw, 5rem) clamp(1.5rem, 5vw, 4rem);
@@ -855,6 +878,9 @@ img, svg { display: block; max-width: 100%; }
 
 /* ---------- Tablet & mobile ---------- */
 @media (max-width: 900px) {
+  .product { grid-template-columns: 1fr; }
+  .product-shot { padding: 0 0 0 clamp(1.75rem, 4vw, 3.25rem); }
+
   .hero-grid {
     grid-template-columns: 1fr;
     min-height: 0;
